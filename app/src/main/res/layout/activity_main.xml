@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <!-- JUDUL -->
+    <TextView
+        android:id="@+id/txtJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="KALKULATOR LUAS"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- INPUT PANJANG -->
+    <EditText
+        android:id="@+id/edtPanjang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtJudul"
+        android:layout_marginTop="30dp"
+        android:hint="Masukkan panjang"
+        android:inputType="numberDecimal"
+        android:textSize="16sp" />
+
+    <!-- INPUT LEBAR -->
+    <EditText
+        android:id="@+id/edtLebar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/edtPanjang"
+        android:layout_marginTop="15dp"
+        android:hint="Masukkan lebar"
+        android:inputType="numberDecimal"
+        android:textSize="16sp" />
+
+    <!-- TOMBOL HITUNG -->
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/edtLebar"
+        android:layout_marginTop="25dp"
+        android:text="HITUNG"
+        android:textSize="14sp"
+        android:onClick="hitungLuas" />
+
+    <!-- HASIL -->
+    <TextView
+        android:id="@+id/txtHasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnHitung"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="Luas: "
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
